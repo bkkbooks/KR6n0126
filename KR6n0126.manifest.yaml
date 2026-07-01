@@ -1,0 +1,379 @@
+canonical_identifier: bkk:krp/KR6n0126/v1
+canonical_location: https://kanripo.org/bkk/KR6n0126/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大乘法苑義林章決擇記
+  identifiers:
+    alt_id:
+    - X55n0883
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0883.xml
+    old_id: X55n0883
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0126_000.yaml, hash: 'sha256:77f4057417ad053e2c620878124159599f48879125579a94f409429ee1396e8d'}
+  - {seq: 2, filename: KR6n0126_002.yaml, hash: 'sha256:7bbff5748e596fa62abc4dda58ed2e334a3735b4c59f7a6b5a243472051926e2'}
+  - {seq: 3, filename: KR6n0126_003.yaml, hash: 'sha256:4cd6cffd621ec30c1b2620e594f3c51accbc3aec19755c05e5b13eba0262d87a'}
+  - {seq: 4, filename: KR6n0126_004.yaml, hash: 'sha256:160a92b9d17a226a72a5a61dca319c1b0feab96a0ee8e4d70304100e670f9031'}
+  - {seq: 5, filename: KR6n0126_005.yaml, hash: 'sha256:09f8b8f4003f175c23b0c85a502ef595cd62b3560a8a92a1a5e241b3590830c3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0126_000.markers.yaml, hash: 'sha256:347b215315c1080b74dda8fa45d9e9f5b2fafd4fbf199eb68b61da2977f4ee28'}
+  - {seq: 2, role: markers, filename: assets/KR6n0126_002.markers.yaml, hash: 'sha256:cf64ddc492a7b0355dcbc2239df2a31f313e3167e75280f700a8caf276465870'}
+  - {seq: 3, role: markers, filename: assets/KR6n0126_003.markers.yaml, hash: 'sha256:a5bb6c47c0df2d0f0ec05b738e19b4357aeb3dbe83f6edf1e84745741aee94eb'}
+  - {seq: 4, role: markers, filename: assets/KR6n0126_004.markers.yaml, hash: 'sha256:236a687d3e8b5be9c06ef608866d15855ce03df51fb41bcd2086a0106cd605cd'}
+  - {seq: 5, role: markers, filename: assets/KR6n0126_005.markers.yaml, hash: 'sha256:910a4876d84e827ff8724365965075ca05ba089cb1f0a70d39288e0639197a36'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6n0126_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 883-A 法苑義林章決擇記序引
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6n0126_X_000-mulu-2
+    span:
+    - front
+    - 210
+    - 210
+  label: 大乘法苑義林章決擇記目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0126_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 12713
+  label: 大乘法苑義林章決擇記卷上本
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0126_X_1a-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 總料簡章
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0126_X_1a-mulu-2
+    span:
+    - body
+    - 10787
+    - 10787
+  label: 五心章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 12278
+  label: 法苑義林章決擇記卷上末
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 唯識章(卷第一末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-mulu-2
+    span:
+    - body
+    - 4027
+    - 4027
+  label: 諸乘章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-mulu-3
+    span:
+    - body
+    - 4740
+    - 4740
+  label: 諸藏章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-mulu-4
+    span:
+    - body
+    - 5460
+    - 5460
+  label: 十二分教章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-mulu-5
+    span:
+    - body
+    - 6063
+    - 6063
+  label: 斷障章(卷第二末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-mulu-6
+    span:
+    - body
+    - 9155
+    - 9155
+  label: 二諦章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0126_X_1b-mulu-7
+    span:
+    - body
+    - 9924
+    - 9924
+  label: 四大種章(卷第三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 13923
+  label: 法苑義林章決擇記卷下本
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 五根章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-2
+    span:
+    - body
+    - 606
+    - 606
+  label: 表無表章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-3
+    span:
+    - body
+    - 6661
+    - 6661
+  label: 歸敬章(卷第四本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-4
+    span:
+    - body
+    - 7376
+    - 7376
+  label: 四食章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-5
+    span:
+    - body
+    - 9009
+    - 9009
+  label: 六十二見章(卷第四末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-6
+    span:
+    - body
+    - 10337
+    - 10337
+  label: 八解脫章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-7
+    span:
+    - body
+    - 12061
+    - 12061
+  label: 二執章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-8
+    span:
+    - body
+    - 12152
+    - 12152
+  label: 二十七賢聖章(卷第五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-9
+    span:
+    - body
+    - 13132
+    - 13132
+  label: 三科章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0126_X_2a-mulu-10
+    span:
+    - body
+    - 13722
+    - 13722
+  label: 極微章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 13904
+  label: 法苑義林章決擇記卷下末
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 勝定果色章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-2
+    span:
+    - body
+    - 1579
+    - 1579
+  label: 十因章(卷第五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-3
+    span:
+    - body
+    - 2789
+    - 2789
+  label: 五果章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-4
+    span:
+    - body
+    - 2975
+    - 2975
+  label: 法處色變章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-5
+    span:
+    - body
+    - 5138
+    - 5138
+  label: 三寶章(卷第六本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-6
+    span:
+    - body
+    - 6554
+    - 6554
+  label: 破魔章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-7
+    span:
+    - body
+    - 7032
+    - 7032
+  label: 三慧章(卷第六末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-8
+    span:
+    - body
+    - 9256
+    - 9256
+  label: 三輪章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0126_X_2b-mulu-9
+    span:
+    - body
+    - 10277
+    - 10277
+  label: 三身章(卷第七本)
+  type: mulu
+  level: 1
+hash: sha256:a376b9cd421878264861934589e8dc73a85d6be6718d6361613aafffe0ffef1b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
