@@ -8,15 +8,15 @@ body:
   hash: sha256:049d42dd00762a2bd5b3a06b1acab197c1a9afa8c72bce33966b41c4a35aa820
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法苑義林章決擇記卷下末, id: KR6n0126_X_2b-juan-start, juan_n: 2b, jhead: 法苑義林章決擇記卷下末}
-  - {type: 其他, offset: 5, content: 勝定果色章, id: KR6n0126_X_2b-mulu-1, level: '1'}
-  - {type: 其他, offset: 1579, content: 十因章(卷第五末), id: KR6n0126_X_2b-mulu-2, level: '1'}
-  - {type: 其他, offset: 2789, content: 五果章, id: KR6n0126_X_2b-mulu-3, level: '1'}
-  - {type: 其他, offset: 2975, content: 法處色變章, id: KR6n0126_X_2b-mulu-4, level: '1'}
-  - {type: 其他, offset: 5138, content: 三寶章(卷第六本), id: KR6n0126_X_2b-mulu-5, level: '1'}
-  - {type: 其他, offset: 6554, content: 破魔章, id: KR6n0126_X_2b-mulu-6, level: '1'}
-  - {type: 其他, offset: 7032, content: 三慧章(卷第六末), id: KR6n0126_X_2b-mulu-7, level: '1'}
-  - {type: 其他, offset: 9256, content: 三輪章, id: KR6n0126_X_2b-mulu-8, level: '1'}
-  - {type: 其他, offset: 10277, content: 三身章(卷第七本), id: KR6n0126_X_2b-mulu-9, level: '1'}
+  - {type: 'cbeta:mulu', offset: 5, content: 勝定果色章, id: KR6n0126_X_2b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1579, content: 十因章(卷第五末), id: KR6n0126_X_2b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2789, content: 五果章, id: KR6n0126_X_2b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2975, content: 法處色變章, id: KR6n0126_X_2b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5138, content: 三寶章(卷第六本), id: KR6n0126_X_2b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6554, content: 破魔章, id: KR6n0126_X_2b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7032, content: 三慧章(卷第六末), id: KR6n0126_X_2b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9256, content: 三輪章, id: KR6n0126_X_2b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10277, content: 三身章(卷第七本), id: KR6n0126_X_2b-mulu-9, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13904, content: 法苑義林章決擇記下末終, id: KR6n0126_X_2b-juan-end, juan_n: 2b, jhead: 法苑義林章決擇記下末終}
 metadata:
   title: 大乘法苑義林章決擇記
@@ -26,4 +26,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X55/X55n0883.xml
     old_id: X55n0883
-hash: sha256:240689120732c4f36714c74c847c7533d0f41dc391c115dfa4c99f94bd062f8a
+hash: sha256:1b7b9b418674e5dab6add975d239e126d8f9c6d95323aa75f618f4c29d9a1650

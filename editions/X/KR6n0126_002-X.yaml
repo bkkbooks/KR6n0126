@@ -8,8 +8,8 @@ body:
   hash: sha256:9e8cc695faacb2a70117604aa80bbba4fd4b001e42012791c5cfe68920403bd3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大乘法苑義林章決擇記卷上本, id: KR6n0126_X_1a-juan-start, juan_n: 1a, jhead: 大乘法苑義林章決擇記卷上本}
-  - {type: 其他, offset: 0, content: 總料簡章, id: KR6n0126_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 10787, content: 五心章, id: KR6n0126_X_1a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 總料簡章, id: KR6n0126_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10787, content: 五心章, id: KR6n0126_X_1a-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12713, content: 法苑義林章決擇記卷上本, id: KR6n0126_X_1a-juan-end, juan_n: 1a, jhead: 法苑義林章決擇記卷上本}
 metadata:
   title: 大乘法苑義林章決擇記
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X55/X55n0883.xml
     old_id: X55n0883
-hash: sha256:26c0408c2b7651bc1877f6743ac66a9eb92f9beba6c9033d813e0a8073f9a115
+hash: sha256:1d933104bfe63b07a7a84a51b36f5a69d79845ac3a735f22c7e390fdbbb93878

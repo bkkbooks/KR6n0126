@@ -8,16 +8,16 @@ body:
   hash: sha256:3dbe4afb609201befd68aa73d3e9a539fa219a02bb862aa8dc5d47b69c988e21
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法苑義林章決擇記卷下本, id: KR6n0126_X_2a-juan-start, juan_n: 2a, jhead: 法苑義林章決擇記卷下本}
-  - {type: 其他, offset: 5, content: 五根章, id: KR6n0126_X_2a-mulu-1, level: '1'}
-  - {type: 其他, offset: 606, content: 表無表章, id: KR6n0126_X_2a-mulu-2, level: '1'}
-  - {type: 其他, offset: 6661, content: 歸敬章(卷第四本), id: KR6n0126_X_2a-mulu-3, level: '1'}
-  - {type: 其他, offset: 7376, content: 四食章, id: KR6n0126_X_2a-mulu-4, level: '1'}
-  - {type: 其他, offset: 9009, content: 六十二見章(卷第四末), id: KR6n0126_X_2a-mulu-5, level: '1'}
-  - {type: 其他, offset: 10337, content: 八解脫章, id: KR6n0126_X_2a-mulu-6, level: '1'}
-  - {type: 其他, offset: 12061, content: 二執章, id: KR6n0126_X_2a-mulu-7, level: '1'}
-  - {type: 其他, offset: 12152, content: 二十七賢聖章(卷第五本), id: KR6n0126_X_2a-mulu-8, level: '1'}
-  - {type: 其他, offset: 13132, content: 三科章, id: KR6n0126_X_2a-mulu-9, level: '1'}
-  - {type: 其他, offset: 13722, content: 極微章, id: KR6n0126_X_2a-mulu-10, level: '1'}
+  - {type: 'cbeta:mulu', offset: 5, content: 五根章, id: KR6n0126_X_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 606, content: 表無表章, id: KR6n0126_X_2a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6661, content: 歸敬章(卷第四本), id: KR6n0126_X_2a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7376, content: 四食章, id: KR6n0126_X_2a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9009, content: 六十二見章(卷第四末), id: KR6n0126_X_2a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10337, content: 八解脫章, id: KR6n0126_X_2a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12061, content: 二執章, id: KR6n0126_X_2a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12152, content: 二十七賢聖章(卷第五本), id: KR6n0126_X_2a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13132, content: 三科章, id: KR6n0126_X_2a-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13722, content: 極微章, id: KR6n0126_X_2a-mulu-10, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13923, content: 法苑義林章決擇記卷下本, id: KR6n0126_X_2a-juan-end, juan_n: 2a, jhead: 法苑義林章決擇記卷下本}
 metadata:
   title: 大乘法苑義林章決擇記
@@ -27,4 +27,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X55/X55n0883.xml
     old_id: X55n0883
-hash: sha256:798118bcacd41f828dd9f90505f375cd777f2cc91f16d904a7c4642e6417e14a
+hash: sha256:16c6b0356744ee75cd2898c62abd50d2f3185b96b1a486ae5fca9739fdcfcac7

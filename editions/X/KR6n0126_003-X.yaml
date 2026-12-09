@@ -8,13 +8,13 @@ body:
   hash: sha256:380a93a00ab507b4df051acedfe8c6116dbfb1859e95086165f5fc091d45a823
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法苑義林章決擇記卷上末, id: KR6n0126_X_1b-juan-start, juan_n: 1b, jhead: 法苑義林章決擇記卷上末}
-  - {type: 其他, offset: 5, content: 唯識章(卷第一末), id: KR6n0126_X_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 4027, content: 諸乘章, id: KR6n0126_X_1b-mulu-2, level: '1'}
-  - {type: 其他, offset: 4740, content: 諸藏章, id: KR6n0126_X_1b-mulu-3, level: '1'}
-  - {type: 其他, offset: 5460, content: 十二分教章, id: KR6n0126_X_1b-mulu-4, level: '1'}
-  - {type: 其他, offset: 6063, content: 斷障章(卷第二末), id: KR6n0126_X_1b-mulu-5, level: '1'}
-  - {type: 其他, offset: 9155, content: 二諦章, id: KR6n0126_X_1b-mulu-6, level: '1'}
-  - {type: 其他, offset: 9924, content: 四大種章(卷第三本), id: KR6n0126_X_1b-mulu-7, level: '1'}
+  - {type: 'cbeta:mulu', offset: 5, content: 唯識章(卷第一末), id: KR6n0126_X_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4027, content: 諸乘章, id: KR6n0126_X_1b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4740, content: 諸藏章, id: KR6n0126_X_1b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5460, content: 十二分教章, id: KR6n0126_X_1b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6063, content: 斷障章(卷第二末), id: KR6n0126_X_1b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9155, content: 二諦章, id: KR6n0126_X_1b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9924, content: 四大種章(卷第三本), id: KR6n0126_X_1b-mulu-7, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12278, content: 法苑義林章決擇記卷上末, id: KR6n0126_X_1b-juan-end, juan_n: 1b, jhead: 法苑義林章決擇記卷上末}
 metadata:
   title: 大乘法苑義林章決擇記
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X55/X55n0883.xml
     old_id: X55n0883
-hash: sha256:0bcaef22b31a0f7edf6a61a70cf738f516d39c148a4b81bc5f5cdbf9f6e13466
+hash: sha256:30f36f4794f87e297b7ad59d06c2d2776c2b217d76db7323a9fa9a6849a51e40
